@@ -1,0 +1,11 @@
+{
+  "enabled": false,
+  "independent_free_project_check": false,
+  "data_transfer_permitted": false,
+  "quota_checked": false,
+  "verified_until_utc": 0,
+  "models": {"gemini-3.5-flash-lite": {"rpm": 5, "tpm": 40000, "rpd": 30}},
+  "aggregate_rpd": 30,
+  "reserve": 25,
+  "recovery_reserve": 5
+}
